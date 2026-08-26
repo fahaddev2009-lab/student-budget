@@ -1,21 +1,26 @@
-Student Budget
+# Student Budget
 
-Private, ad-free, student-first budget and expense tracker.
+A private, ad-free, student-first budget and expense tracker.
 
-Features
-Monthly budget tracking
-Daily spending limit
-Expenses by month
-Daily, weekly, monthly & one-time expenses
-Spending breakdown
-Savings goals
-Semester budget
-Dark mode
-Local/private data storage
-Privacy
+Student Budget helps students manage their **monthly expenses, daily spending, savings goals, and semester budgets** in one simple app.
 
-Your financial data is stored locally in your browser. No account or server is required.
+### Features
 
-Status
+* Monthly budget tracking
+* Daily safe spending amount
+* Expenses organized by month
+* Daily, weekly, monthly & one-time expenses
+* Spending breakdown by category
+* Savings goals
+* Semester budget tracking
+* Dark mode
+* Private local data storage
+* No ads
 
-Student Budget V3 — currently in development/testing.
+### Privacy
+
+Your expense and budget data is stored locally in your browser. No account or server is required.
+
+### Version
+
+**Student Budget V3**
